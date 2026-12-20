@@ -1,0 +1,15 @@
+data/*.parquet
+data/*.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+.env
+*.pyo
+.cache/
+
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*.cache
